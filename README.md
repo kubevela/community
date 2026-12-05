@@ -32,7 +32,7 @@ KubeVela is an open source project with an active development community. The pro
 
 ## Communication
 
-We want your contributions and suggestions! One of the easiest ways to contribute is to participate in discussions, chat on IM or join the bi-weekly community calls.
+We want your contributions and suggestions! One of the easiest ways to contribute is to participate in discussions, chat on IM or join the weekly community calls.
 
 ### Questions and issues
 
