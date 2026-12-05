@@ -30,6 +30,18 @@ This is required when the proposed functionality is intended to introduce new be
 
 If all you want to propose is a simple addition to KubeVela or the CLI, or even a bugfix, you can just open [a new issue on GitHub](https://github.com/kubevela/kubevela/issues/new/choose).
 
+### Issues before pull requests
+
+This applies to every repository in the KubeVela organizations.
+
+All changes, including simple additions and bug fixes, must have an associated issue assigned by a maintainer before a pull request is raised. A pull request without an assigned issue will not be picked up and may be closed.
+
+The following are exempt:
+
+- Automated dependency and backport pull requests.
+- Pull requests raised by maintainers, when needed.
+- Security fixes handled through the private process in the [Security document](https://github.com/kubevela/kubevela/blob/master/SECURITY.md). Security vulnerabilities must never be reported in a public issue.
+
 ## Membership
 
 The KubeVela community membership is defined in the [KubeVela Community Membership document](https://github.com/kubevela/community/blob/main/community-membership.md). 
@@ -43,7 +55,7 @@ Maintainers **MUST** remain active. If they are unresponsive for >6 months, they
 New maintainers can be added to the project by a [super-majority](https://en.wikipedia.org/wiki/Supermajority#Two-thirds_vote) vote of the existing maintainers.
 A potential maintainer may be nominated by an existing maintainer.
 A vote is conducted in private between the current maintainers over the course of a one week voting period.
-At the end of the week, votes are counted and a pull request is made on the repo adding the new maintainer to the [CODEOWNERS](https://github.com/kubevela/kubevela/blob/master/.github/CODEOWNERS) file.
+At the end of the week, votes are counted and a pull request is made on this repo adding the new maintainer to [OWNERS.md](OWNERS.md), and to the `CODEOWNERS` file of each repository they will maintain.
 
 A maintainer may step down by submitting an [issue](https://github.com/kubevela/kubevela/issues/new/choose) stating their intent.
 
