@@ -1,6 +1,6 @@
 # Triage issues
 
-The main goal of issue triage is to categorize all incoming KubeVela issues and make sure each issue has all basic
+The main goal of issue triage is to categorize all incoming issues across the KubeVela repositories and make sure each issue has all basic
 information needed for anyone else to understand and be able to start working on it.
 
 > **Note:** This information is for KubeVela/KubeVela project Maintainers, Owners, and Admins.
@@ -90,12 +90,12 @@ finding issues that haven't been triaged etc.
 
 Before triaging an issue very far, make sure that the issue's author provided the standard issue information.
 This will help you make an educated recommendation on how to categorize the issue.
-The KubeVela project utilizes [GitHub issue templates](https://help.github.com/en/articles/creating-issue-templates-for-your-repository)
+The KubeVela project utilizes [GitHub issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
 to guide contributors to provide standard information that must be included for each type of template or type of issue.
 
 ### Standard issue information that must be included
 
-Given a certain [issue template]([template](https://github.com/kubevela/kubevela/issues/new/choose)) have been used
+Given a certain [issue template](https://github.com/kubevela/kubevela/issues/new/choose) have been used
 by the issue author or depending how the issue is perceived by the issue triage responsible, the following should
 help you understand what standard issue information that must be included.
 
@@ -200,7 +200,7 @@ First, evaluate if the documentation makes sense to be included in the KubeVela 
 
 - Is this something we want/can maintain as a project?
 - Is this referring to usage of some specific integration/tool and in that case is that a popular use case in combination with KubeVela?
-- If unsure, kindly and politely add a comment explaining that we would need [upvotes](https://help.github.com/en/articles/about-conversations-on-github#reacting-to-ideas-in-comments)
+- If unsure, kindly and politely add a comment explaining that we would need [upvotes](https://docs.github.com/en/get-started/using-github/communicating-on-github)
   to identify that lots of other users want/need this.
 
 Second, label the issue `type/docs` and at least one `area/*` label.
@@ -301,14 +301,14 @@ In general, requesting help from the community means that a contribution has a g
 
 When an issue has all basic information provided, but the triage responsible haven't been able to reproduce the reported
 problem at a first glance, the issue is labeled [Needs investigation](https://github.com/kubevela/kubevela/labels/needs%20investigation).
-Depending on the perceived severity and/or number of [upvotes](https://help.github.com/en/articles/about-conversations-on-github#reacting-to-ideas-in-comments),
+Depending on the perceived severity and/or number of [upvotes](https://docs.github.com/en/get-started/using-github/communicating-on-github),
 the investigation will either be delegated to another maintainer for further investigation or put on hold until someone else (maintainer or contributor)
 picks it up and eventually starts investigating it.
 
 Investigating issues can be a very time consuming task, especially for the maintainers, provide as much related info will
 make it easier for maintainers to investigate.
 
-Even if you don't have the time or knowledge to investigate an issue we highly recommend that you [upvote](https://help.github.com/en/articles/about-conversations-on-github#reacting-to-ideas-in-comments)
+Even if you don't have the time or knowledge to investigate an issue we highly recommend that you [upvote](https://docs.github.com/en/get-started/using-github/communicating-on-github)
 the issue if you happen to have the same problem. If you have further details that may help investigating the issue
 please provide as much information as possible.
 
